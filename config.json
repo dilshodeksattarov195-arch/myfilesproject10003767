@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "shippingfender",
+        "uuid": 34987896,
+        "checksum": "d4rxsg"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": true,
+        "mode": "production"
+    }
+}
